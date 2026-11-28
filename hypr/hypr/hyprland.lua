@@ -40,7 +40,7 @@ hl.monitor({
 local terminal      = "kitty"
 local fileManager   = "thunar"
 local menu          = "wofi --show drun"
-local browser       = "firefox"
+local browser       = "helium-browser"
 local btop          = "~/.config/scripts/bin/btopInit.sh"
 local scriptRunner  = "~/.config/scripts/bin/runner.sh"
 local screenCapture = "flameshot gui"
