@@ -3,7 +3,7 @@
   "position": "top",
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["clock"],
-  "modules-right": ["network", "pulseaudio", "bluetooth", "temperature", "custom/cpu", "memory", "custom/battery"],
+  "modules-right": ["network", "pulseaudio", "bluetooth", "temperature", "custom/cpu", "custom/mem", "custom/battery"],
 
   "hyprland/workspaces": {
     "format": "[{name}]",
@@ -20,10 +20,13 @@
     "return-type": "json"
   },
 
-  "memory": {
-    "format": "[ {used}/{total}GB]",
+  "custom/mem": {
+    "exec": "~/.config/scripts/waybar/getMemUsage.sh",
+    "format": "[{text}]",
     "tooltip": true,
-    "interval": 2
+    "interval": 1,
+    "return-type": "json",
+    "on-click": "kitty -- btop"
   },
 
   "temperature": {

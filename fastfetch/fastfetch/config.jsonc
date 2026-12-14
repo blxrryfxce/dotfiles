@@ -4,56 +4,56 @@
         "type": "file",
         "source": "/home/blurryface/.config/ascii/current.txt",
         "color": {
-            "1": "\u001b[38;2;76;76;79m",
-            "2": "\u001b[38;2;146;143;156m",
-            "3": "\u001b[38;2;209;204;224m"
+            "1": "\u001b[38;2;64;62;69m",
+            "2": "\u001b[38;2;162;100;156m",
+            "3": "\u001b[38;2;232;144;223m"
         }
     },
     "display": {
         "separator": " : ",
         "color": {
-            "keys": "\u001b[38;2;180;170;210m",
-            "separator": "\u001b[38;2;76;76;79m",
-            "title": "\u001b[38;2;180;170;210m"
+            "keys": "\u001b[38;2;120;110;187m",
+            "separator": "\u001b[38;2;64;62;69m",
+            "title": "\u001b[38;2;120;110;187m"
         }
     },
     "modules": [
         {
             "type": "title",
             "color": {
-                "user": "\u001b[38;2;180;170;210m",
-                "at": "\u001b[38;2;180;170;210m",
-                "host": "\u001b[38;2;180;170;210m"
+                "user": "\u001b[38;2;120;110;187m",
+                "at": "\u001b[38;2;120;110;187m",
+                "host": "\u001b[38;2;120;110;187m"
             }
         },
 
-        {"type": "custom", "format": "\u001b[38;2;209;204;224m┌─ \u001b[38;2;180;170;210msystem \u001b[38;2;209;204;224m─────────────────"},
-        {"type": "os", "key": "\u001b[38;2;209;204;224m├─\uf17c OS", "keyColor": "\u001b[38;2;209;204;224m"},
-        {"type": "host", "key": "\u001b[38;2;204;199;219m├─\uf108 Host", "keyColor": "\u001b[38;2;204;199;219m"},
-        {"type": "kernel", "key": "\u001b[38;2;198;193;211m├─\uf085 Kernel", "keyColor": "\u001b[38;2;198;193;211m"},
-        {"type": "uptime", "key": "\u001b[38;2;191;187;204m├─󰔟 Uptime", "keyColor": "\u001b[38;2;191;187;204m"},
-        {"type": "packages", "key": "\u001b[38;2;184;180;197m├─󰏖 Packages", "keyColor": "\u001b[38;2;184;180;197m"},
-        {"type": "shell", "key": "\u001b[38;2;179;175;191m├─\uf489 Shell", "keyColor": "\u001b[38;2;179;175;191m"},
-        {"type": "wm", "key": "\u001b[38;2;172;169;184m├─\uf2d0 WM", "keyColor": "\u001b[38;2;172;169;184m"},
-        {"type": "terminal", "key": "\u001b[38;2;166;162;177m└─\uf120 Terminal", "keyColor": "\u001b[38;2;166;162;177m"},
+        {"type": "custom", "format": "\u001b[38;2;232;144;223m┌─ \u001b[38;2;120;110;187msystem \u001b[38;2;232;144;223m─────────────────"},
+        {"type": "os", "key": "\u001b[38;2;232;144;223m├─\uf17c OS", "keyColor": "\u001b[38;2;232;144;223m"},
+        {"type": "host", "key": "\u001b[38;2;226;141;217m├─\uf108 Host", "keyColor": "\u001b[38;2;226;141;217m"},
+        {"type": "kernel", "key": "\u001b[38;2;217;137;210m├─\uf085 Kernel", "keyColor": "\u001b[38;2;217;137;210m"},
+        {"type": "uptime", "key": "\u001b[38;2;209;133;202m├─󰔟 Uptime", "keyColor": "\u001b[38;2;209;133;202m"},
+        {"type": "packages", "key": "\u001b[38;2;201;129;194m├─󰏖 Packages", "keyColor": "\u001b[38;2;201;129;194m"},
+        {"type": "shell", "key": "\u001b[38;2;194;126;188m├─\uf489 Shell", "keyColor": "\u001b[38;2;194;126;188m"},
+        {"type": "wm", "key": "\u001b[38;2;185;122;180m├─\uf2d0 WM", "keyColor": "\u001b[38;2;185;122;180m"},
+        {"type": "terminal", "key": "\u001b[38;2;177;117;173m└─\uf120 Terminal", "keyColor": "\u001b[38;2;177;117;173m"},
 
-        {"type": "custom", "format": "\u001b[38;2;159;156;169m┌─ \u001b[38;2;180;170;210mhardware \u001b[38;2;159;156;169m───────────────"},
-        {"type": "display", "key": "\u001b[38;2;159;156;169m├─󰍹 Display", "keyColor": "\u001b[38;2;159;156;169m"},
-        {"type": "cpu", "key": "\u001b[38;2;154;151;164m├─󰻠 CPU", "keyColor": "\u001b[38;2;154;151;164m"},
-        {"type": "gpu", "key": "\u001b[38;2;147;144;156m├─󰢮 GPU", "keyColor": "\u001b[38;2;147;144;156m"},
-        {"type": "memory", "key": "\u001b[38;2;140;138;149m├─󰍛 Memory", "keyColor": "\u001b[38;2;140;138;149m"},
-        {"type": "swap", "key": "\u001b[38;2;134;132;142m├─󰓡 Swap", "keyColor": "\u001b[38;2;134;132;142m"},
-        {"type": "disk", "key": "\u001b[38;2;128;126;136m├─󰋊 Disk", "keyColor": "\u001b[38;2;128;126;136m"},
-        {"type": "localip", "key": "\u001b[38;2;122;120;129m├─󰩟 Local IP", "keyColor": "\u001b[38;2;122;120;129m"},
-        {"type": "battery", "key": "\u001b[38;2;115;114;122m└─󰁹 Battery", "keyColor": "\u001b[38;2;115;114;122m"},
+        {"type": "custom", "format": "\u001b[38;2;169;113;165m┌─ \u001b[38;2;120;110;187mhardware \u001b[38;2;169;113;165m───────────────"},
+        {"type": "display", "key": "\u001b[38;2;169;113;165m├─󰍹 Display", "keyColor": "\u001b[38;2;169;113;165m"},
+        {"type": "cpu", "key": "\u001b[38;2;162;110;159m├─󰻠 CPU", "keyColor": "\u001b[38;2;162;110;159m"},
+        {"type": "gpu", "key": "\u001b[38;2;154;106;151m├─󰢮 GPU", "keyColor": "\u001b[38;2;154;106;151m"},
+        {"type": "memory", "key": "\u001b[38;2;145;102;143m├─󰍛 Memory", "keyColor": "\u001b[38;2;145;102;143m"},
+        {"type": "swap", "key": "\u001b[38;2;137;98;136m├─󰓡 Swap", "keyColor": "\u001b[38;2;137;98;136m"},
+        {"type": "disk", "key": "\u001b[38;2;130;94;130m├─󰋊 Disk", "keyColor": "\u001b[38;2;130;94;130m"},
+        {"type": "localip", "key": "\u001b[38;2;122;90;122m├─󰩟 Local IP", "keyColor": "\u001b[38;2;122;90;122m"},
+        {"type": "battery", "key": "\u001b[38;2;113;86;114m└─󰁹 Battery", "keyColor": "\u001b[38;2;113;86;114m"},
 
-        {"type": "custom", "format": "\u001b[38;2;108;107;114m┌─ \u001b[38;2;180;170;210mmisc \u001b[38;2;108;107;114m───────────────────"},
-        {"type": "theme", "key": "\u001b[38;2;108;107;114m├─󰉼 Theme", "keyColor": "\u001b[38;2;108;107;114m"},
-        {"type": "icons", "key": "\u001b[38;2;103;102;108m├─󰀻 Icons", "keyColor": "\u001b[38;2;103;102;108m"},
-        {"type": "font", "key": "\u001b[38;2;96;96;101m├─\uf031 Font", "keyColor": "\u001b[38;2;96;96;101m"},
-        {"type": "cursor", "key": "\u001b[38;2;90;89;94m├─󰇀 Cursor", "keyColor": "\u001b[38;2;90;89;94m"},
-        {"type": "terminalfont", "key": "\u001b[38;2;83;83;87m├─\uf034 Terminal Font", "keyColor": "\u001b[38;2;83;83;87m"},
-        {"type": "locale", "key": "\u001b[38;2;76;76;79m└─󰗊 Locale", "keyColor": "\u001b[38;2;76;76;79m"},
+        {"type": "custom", "format": "\u001b[38;2;105;82;106m┌─ \u001b[38;2;120;110;187mmisc \u001b[38;2;105;82;106m───────────────────"},
+        {"type": "theme", "key": "\u001b[38;2;105;82;106m├─󰉼 Theme", "keyColor": "\u001b[38;2;105;82;106m"},
+        {"type": "icons", "key": "\u001b[38;2;98;79;100m├─󰀻 Icons", "keyColor": "\u001b[38;2;98;79;100m"},
+        {"type": "font", "key": "\u001b[38;2;90;75;93m├─\uf031 Font", "keyColor": "\u001b[38;2;90;75;93m"},
+        {"type": "cursor", "key": "\u001b[38;2;81;71;85m├─󰇀 Cursor", "keyColor": "\u001b[38;2;81;71;85m"},
+        {"type": "terminalfont", "key": "\u001b[38;2;73;67;77m├─\uf034 Terminal Font", "keyColor": "\u001b[38;2;73;67;77m"},
+        {"type": "locale", "key": "\u001b[38;2;64;62;69m└─󰗊 Locale", "keyColor": "\u001b[38;2;64;62;69m"},
 
         "break",
         "colors",

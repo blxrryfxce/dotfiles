@@ -51,13 +51,13 @@
   background: @white;
 }
 
-#custom-cpu, #memory, #temperature, #bluetooth, #custom-battery, #clock, #pulseaudio, #network {
+#custom-cpu, #custom-mem, #temperature, #bluetooth, #custom-battery, #clock, #pulseaudio, #network {
   margin: 5px 8px;
   border-radius: 5px;
 }
 
 #custom-cpu:hover, 
-#memory:hover,
+#custom-mem:hover,
 #temperature:hover,
 #bluetooth:hover,
 #custom-battery:hover,
@@ -74,7 +74,7 @@
 }
 
 /* Memory Colors */
-#memory {
+#custom-mem {
 }
 
 /* Temperature Colors */

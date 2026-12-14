@@ -365,7 +365,7 @@ hl.window_rule({
     match = { initial_class = terminal },
     fullscreen = false,
     float = true,
-    size = "900 600",
+    size = "910 600",
     move = "(cursor_x-450) (cursor_y-275)",
 })
 
