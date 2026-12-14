@@ -168,4 +168,14 @@ configuration {
 
 }
 
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    matching: "fuzzy";
+    sorting-method: "fzf";
+    drun-display-format: "{name}";
+    disable-history: false;
+    max-history-size: 25;
+}
+
 @theme "mytheme"

@@ -272,7 +272,7 @@ hl.bind(mainMod .. " + KP_Add", hl.dsp.exec_cmd("~/.config/scripts/bin/hypr-scal
 hl.bind(mainMod .. " + KP_Subtract", hl.dsp.exec_cmd("~/.config/scripts/bin/hypr-scale - || hyprctl reload")) -- lowers screen scale
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.config/scripts/bin/reload.sh"))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("sh -c 'waypaper --folder ~/.config/wallpapers'")) -- opens wallpaper gui.
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("sh -c 'rofi -show run'"))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("sh -c 'rofi -show drun'"))
 hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("sh -c " .. scriptRunner))
 
 --Requires Hyprlock (lockscreen)
