@@ -1,32 +1,32 @@
-@define-color window_bg_color #18171D;
-@define-color window_fg_color #F5B7EE;
-@define-color view_bg_color #403E45;
-@define-color view_fg_color #F5B7EE;
-@define-color headerbar_bg_color #28134F;
-@define-color headerbar_fg_color #F5B7EE;
-@define-color card_bg_color #181332;
-@define-color card_fg_color #F5B7EE;
-@define-color popover_bg_color #403E45;
-@define-color popover_fg_color #F5B7EE;
-@define-color dialog_bg_color #18171D;
-@define-color dialog_fg_color #F5B7EE;
+@define-color window_bg_color #171717;
+@define-color window_fg_color #D1D1D1;
+@define-color view_bg_color #3E3E3E;
+@define-color view_fg_color #D1D1D1;
+@define-color headerbar_bg_color #424242;
+@define-color headerbar_fg_color #D1D1D1;
+@define-color card_bg_color #3E3E3E;
+@define-color card_fg_color #D1D1D1;
+@define-color popover_bg_color #3E3E3E;
+@define-color popover_fg_color #D1D1D1;
+@define-color dialog_bg_color #171717;
+@define-color dialog_fg_color #D1D1D1;
 
-@define-color accent_bg_color #591D7D;
-@define-color accent_fg_color #F5B7EE;
-@define-color accent_color #591D7D;
+@define-color accent_bg_color #434343;
+@define-color accent_fg_color #D1D1D1;
+@define-color accent_color #434343;
 
-@define-color success_bg_color #28134F;
-@define-color success_fg_color #F5B7EE;
-@define-color success_color #28134F;
+@define-color success_bg_color #424242;
+@define-color success_fg_color #D1D1D1;
+@define-color success_color #424242;
 
-@define-color warning_bg_color #786EBB;
-@define-color warning_fg_color #F5B7EE;
-@define-color warning_color #786EBB;
+@define-color warning_bg_color #5C5C5C;
+@define-color warning_fg_color #D1D1D1;
+@define-color warning_color #5C5C5C;
 
-@define-color error_bg_color #181332;
-@define-color error_fg_color #F5B7EE;
-@define-color error_color #181332;
+@define-color error_bg_color #3E3E3E;
+@define-color error_fg_color #D1D1D1;
+@define-color error_color #3E3E3E;
 
-@define-color borders #7C1AC8;
-@define-color sidebar_bg_color #403E45;
-@define-color sidebar_fg_color #F5B7EE;
+@define-color borders #464646;
+@define-color sidebar_bg_color #3E3E3E;
+@define-color sidebar_fg_color #D1D1D1;
